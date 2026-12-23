@@ -1,0 +1,23 @@
+Framework architecture
+1. Explain your complete Selenium framework architecture.
+2. Why did you choose Page Object Model?
+3. What is the difference between Page Object and Page Component Object?
+4. Why do we use ThreadLocal WebDriver?
+5. Explain the Factory Design Pattern in DriverFactory.
+6. How do you maintain reusable explicit waits?
+7. How do you handle stale elements?
+
+TestNG and Selenium
+8. How do you implement data-driven testing?
+9. What is the difference between hard and soft assertions?
+10. How do you run smoke and regression tests separately?
+11. How do you execute multiple browsers?
+12. How do you make test cases independent?
+
+CI/CD and reporting
+13. How do you generate Allure reports?
+14. How do you attach screenshots to failed tests?
+15. Explain the complete GitHub Actions pipeline.
+16. What is the difference between ChromeDriver and RemoteWebDriver?
+17. How do you execute Selenium tests using Docker Grid?
+18. How do you debug a test that passes locally but fails in CI?
