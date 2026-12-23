@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Ecommerce Automation Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="com.selenium.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Ecommerce Regression Tests">
+        <classes>
+            <class name="com.selenium.tests.LoginTest"/>
+            <class name="com.selenium.tests.InventoryTest"/>
+            <class name="com.selenium.tests.CartTest"/>
+            <class name="com.selenium.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>
